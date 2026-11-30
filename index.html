@@ -3,84 +3,488 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Свет Миру — Церковь в Сутоморе</title>
-<meta name="description" content="Церковь «Свет Миру» в Сутоморе, Черногория. Добро пожаловать!">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Свет Миру — Церковь в Сутоморе, Черногория</title>
+<meta name="description" content="Церковь «Свет Миру» в Сутоморе, Черногория. Евангельская церковь. Богослужения, библейские группы, живая община.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --gold: #c9a84c; --gold-light: #e8d5a3; --dark: #1a1612;
-    --dark-mid: #2d2520; --cream: #f9f5ee; --text: #3d3530; --text-light: #7a6e65;
-  }
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--text); line-height: 1.7; }
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: #fff; display: flex; align-items: center; justify-content: space-between;
-    padding: 0 2rem; height: 72px; border-top: 4px solid #6b5b8e;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-  }
-  .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
-  .logo-icon { display: grid; grid-template-columns: repeat(3, 14px); grid-template-rows: repeat(3, 14px); gap: 3px; }
-  .logo-icon span { width: 14px; height: 14px; border-radius: 50%; }
-  .logo-icon span.f { background: linear-gradient(135deg, #ffd93d, #f5b800); }
-  .logo-icon span.e { background: transparent; border: 2.5px solid #ffd020; }
-  .logo-text { display: flex; flex-direction: column; gap: 1px; }
-  .logo-name { color: #1a1a1a; font-size: 1.9rem; font-weight: 900; letter-spacing: 0.04em; line-height: 1; font-family: 'Inter', sans-serif; }
-  .logo-slogan { color: #888; font-size: 0.6rem; letter-spacing: 0.18em; line-height: 1; font-weight: 400; }
-  .nav-links { display: flex; gap: 2rem; list-style: none; }
-  .nav-links a { color: #333; text-decoration: none; font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 500; transition: color 0.2s; }
-  .nav-links a:hover { color: #d4a017; }
-  .nav-cta { background: #2a9d8f; color: #fff !important; padding: 0.5rem 1.1rem; border-radius: 3px; font-weight: 700 !important; }
-  .nav-cta:hover { background: #238a7d; }
-  .hero { min-height: 100vh; background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6rem 2rem 4rem; position: relative; overflow: hidden; }
-  .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 60%, rgba(201,168,76,0.08) 0%, transparent 70%); }
-  .hero-cross { font-size: 3.5rem; color: var(--gold); margin-bottom: 2rem; opacity: 0.9; animation: glow 3s ease-in-out infinite alternate; }
-  @keyframes glow { from { text-shadow: 0 0 10px rgba(201,168,76,0.3); } to { text-shadow: 0 0 30px rgba(201,168,76,0.6); } }
-  .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 300; color: #fff; letter-spacing: 0.04em; line-height: 1.1; margin-bottom: 0.5rem; }
-  .hero h1 span { color: var(--gold); }
-  .hero-subtitle { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: clamp(1rem, 2.5vw, 1.4rem); font-weight: 300; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 1.5rem; }
-  .hero-location { color: rgba(255,255,255,0.45); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 3rem; }
-  .hero-divider { width: 60px; height: 1px; background: var(--gold); margin: 0 auto 2rem; opacity: 0.6; }
-  .hero-verse { max-width: 480px; color: rgba(255,255,255,0.55); font-size: 0.95rem; font-style: italic; line-height: 1.8; }
-  .scroll-hint { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.3); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; animation: bounce 2s ease-in-out infinite; }
-  @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
-  .scroll-arrow { font-size: 1.2rem; }
-  section { padding: 6rem 2rem; }
-  .container { max-width: 1000px; margin: 0 auto; }
-  .section-label { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; font-weight: 500; }
-  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; color: var(--dark); line-height: 1.2; margin-bottom: 1.5rem; }
-  .section-title.light { color: #fff; }
-  .welcome { background: var(--cream); }
-  .welcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-  .welcome-text p { color: var(--text-light); margin-bottom: 1.2rem; font-size: 1.05rem; }
-  .welcome-ornament { display: flex; align-items: center; justify-content: center; font-size: 6rem; color: var(--gold); opacity: 0.15; font-family: 'Cormorant Garamond', serif; }
-  .info-section { background: var(--dark-mid); }
-  .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
-  .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15); border-radius: 4px; padding: 2rem; text-align: center; transition: border-color 0.3s, background 0.3s; }
-  .card:hover { border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.05); }
-  .card-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
-  .card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: 1.3rem; font-weight: 400; margin-bottom: 0.75rem; }
-  .card p { color: rgba(255,255,255,0.45); font-size: 0.9rem; line-height: 1.7; }
-  .contact-section { background: var(--cream); }
-  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3rem; }
-  .contact-item { display: flex; gap: 1rem; align-items: flex-start; padding: 1.5rem; border-left: 2px solid var(--gold); background: #fff; border-radius: 0 4px 4px 0; }
-  .contact-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
-  .contact-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.3rem; }
-  .contact-value { color: var(--text); font-size: 1rem; }
-  footer { background: var(--dark); text-align: center; padding: 2.5rem 2rem; border-top: 1px solid rgba(201,168,76,0.15); }
-  footer p { color: rgba(255,255,255,0.3); font-size: 0.8rem; letter-spacing: 0.08em; }
-  footer strong { color: var(--gold); font-weight: 400; }
-  @media (max-width: 768px) {
-    .nav-links { display: none; }
-    .welcome-grid, .cards-grid, .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-    .welcome-ornament { display: none; }
-    section { padding: 4rem 1.5rem; }
-  }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #c9a84c;
+  --gold-light: #e8d5a3;
+  --purple: #6b5b8e;
+  --dark: #1a1612;
+  --dark-mid: #2d2520;
+  --cream: #f9f5ee;
+  --text: #3d3530;
+  --text-light: #7a6e65;
+  --teal: #2a9d8f;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--text); line-height: 1.7; overflow-x: hidden; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(10px);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5rem;
+  height: 72px;
+  border-top: none;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  transition: box-shadow 0.3s;
+}
+
+nav.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.15); }
+
+.nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+
+.logo-icon {
+  display: grid;
+  grid-template-columns: repeat(3, 14px);
+  grid-template-rows: repeat(3, 14px);
+  gap: 3px;
+}
+.logo-icon span { width: 14px; height: 14px; border-radius: 50%; }
+.logo-icon span.f { background: linear-gradient(135deg, #ffd93d, #f5b800); }
+.logo-icon span.e { background: transparent; border: 2.5px solid #ffd020; }
+
+.logo-text { display: flex; flex-direction: column; gap: 1px; }
+.logo-name { color: #1a1a1a; font-size: 1.9rem; font-weight: 900; letter-spacing: 0.04em; line-height: 1; font-family: 'Inter', sans-serif; }
+.logo-slogan { color: #888; font-size: 0.6rem; letter-spacing: 0.18em; line-height: 1; font-weight: 400; }
+
+.nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+.nav-links a { color: #333; text-decoration: none; font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 500; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover { color: var(--gold); }
+.nav-cta { background: var(--teal) !important; color: #fff !important; padding: 0.5rem 1.2rem; border-radius: 3px; font-weight: 700 !important; transition: background 0.2s !important; }
+.nav-cta:hover { background: #238a7d !important; }
+
+/* hamburger */
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+.nav-toggle span { display: block; width: 24px; height: 2px; background: var(--dark); margin: 5px 0; transition: all 0.3s; border-radius: 2px; }
+.nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* mobile menu */
+.mobile-menu {
+  display: none;
+  position: fixed; top: 76px; left: 0; right: 0; z-index: 190;
+  background: #fff;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  border-top: 1px solid rgba(0,0,0,0.06);
+  flex-direction: column; gap: 1.2rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { color: #333; text-decoration: none; font-size: 0.9rem; letter-spacing: 0.08em; font-weight: 500; text-transform: uppercase; padding: 0.5rem 0; border-bottom: 1px solid rgba(0,0,0,0.06); }
+.mobile-menu .m-cta { background: var(--teal); color: #fff !important; padding: 0.8rem 1.5rem; border-radius: 4px; text-align: center; border: none; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  background: var(--dark);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 7rem 2rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(107,91,142,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(42,157,143,0.06) 0%, transparent 50%);
+}
+
+.hero-particles { position: absolute; inset: 0; overflow: hidden; }
+.particle {
+  position: absolute;
+  width: 2px; height: 2px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: 0;
+  animation: float-up linear infinite;
+}
+.particle:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+.particle:nth-child(2) { left: 25%; animation-duration: 12s; animation-delay: 2s; }
+.particle:nth-child(3) { left: 50%; animation-duration: 9s; animation-delay: 4s; }
+.particle:nth-child(4) { left: 75%; animation-duration: 11s; animation-delay: 1s; }
+.particle:nth-child(5) { left: 90%; animation-duration: 7s; animation-delay: 3s; }
+
+@keyframes float-up {
+  0% { bottom: -10px; opacity: 0; transform: scale(1); }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.3; }
+  100% { bottom: 100%; opacity: 0; transform: scale(0.5); }
+}
+
+.hero-content { position: relative; z-index: 2; }
+
+.hero-cross {
+  font-size: 3.5rem;
+  color: var(--gold);
+  margin-bottom: 2rem;
+  display: block;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 10px rgba(201,168,76,0.3), 0 0 20px rgba(201,168,76,0.1); }
+  to { text-shadow: 0 0 30px rgba(201,168,76,0.7), 0 0 60px rgba(201,168,76,0.3); }
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 300;
+  color: #fff;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  margin-bottom: 0.4rem;
+}
+.hero h1 span { color: var(--gold); }
+
+.hero-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold-light);
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-location {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.82rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.hero-divider { width: 50px; height: 1px; background: var(--gold); margin: 0 auto 2rem; opacity: 0.5; }
+
+.hero-verse-block {
+  max-width: 500px;
+  margin: 0 auto 3rem;
+  text-align: center;
+  padding: 2rem 2.5rem;
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 6px;
+  background: rgba(255,255,255,0.03);
+}
+.hero-verse-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 300;
+  color: rgba(255,255,255,0.82);
+  line-height: 1.9;
+  margin-bottom: 1rem;
+}
+.hero-verse-ref {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary { background: var(--teal); color: #fff; padding: 0.9rem 2rem; border-radius: 3px; text-decoration: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; transition: background 0.2s, transform 0.2s; }
+.btn-primary:hover { background: #238a7d; transform: translateY(-2px); }
+.btn-outline { border: 1px solid rgba(201,168,76,0.5); color: var(--gold-light); padding: 0.9rem 2rem; border-radius: 3px; text-decoration: none; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; transition: border-color 0.2s, transform 0.2s; }
+.btn-outline:hover { border-color: var(--gold); transform: translateY(-2px); }
+
+.scroll-hint {
+  position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+  color: rgba(255,255,255,0.25);
+  font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+  animation: bounce 2.5s ease-in-out infinite;
+}
+@keyframes bounce {
+  0%,100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ── SCROLL ANIMATIONS ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity: 0; transform: translateX(-30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-left.visible { opacity: 1; transform: translateX(0); }
+.reveal-right { opacity: 0; transform: translateX(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+/* ── SECTIONS ── */
+section { padding: 6rem 2rem; }
+.container { max-width: 1060px; margin: 0 auto; }
+
+.section-label { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; font-weight: 500; }
+.section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 400; color: var(--dark); line-height: 1.15; margin-bottom: 1.5rem; }
+.section-title.light { color: #fff; }
+
+/* ── WELCOME ── */
+.welcome { background: var(--cream); }
+.welcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.welcome-text p { color: var(--text-light); margin-bottom: 1.2rem; font-size: 1.05rem; }
+.welcome-visual {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; aspect-ratio: 1;
+  max-width: 320px;
+  margin: 0 auto;
+  position: relative;
+}
+.welcome-cross-big {
+  font-size: 8rem;
+  color: var(--gold);
+  opacity: 0.12;
+  font-family: 'Cormorant Garamond', serif;
+  position: absolute;
+}
+.welcome-quote {
+  position: relative;
+  text-align: center;
+  padding: 2.5rem;
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 8px;
+  background: #fff;
+}
+.welcome-quote blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+.welcome-quote cite { font-size: 0.75rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* ── SCHEDULE ── */
+.schedule-section { background: #fff; }
+.schedule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+.schedule-card {
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 8px;
+  padding: 2rem 1.8rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.schedule-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--purple));
+}
+.schedule-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.08); }
+.schedule-day { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 0.5rem; }
+.schedule-name { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--dark); margin-bottom: 0.4rem; }
+.schedule-time { font-size: 1.8rem; font-weight: 700; color: var(--purple); margin-bottom: 0.6rem; letter-spacing: -0.02em; }
+.schedule-desc { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; }
+
+/* ── PASTOR ── */
+.pastor-section { background: var(--dark); }
+.pastor-grid { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center; }
+.pastor-photo {
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(201,168,76,0.08);
+  font-size: 5rem;
+  flex-shrink: 0;
+}
+.pastor-label { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; font-weight: 500; }
+.pastor-name { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; color: #fff; font-weight: 400; margin-bottom: 1rem; }
+.pastor-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--gold-light);
+  line-height: 1.7;
+  border-left: 2px solid var(--gold);
+  padding-left: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.pastor-bio { color: rgba(255,255,255,0.5); font-size: 0.95rem; line-height: 1.8; }
+
+/* ── COMMUNITY ── */
+.community-section { background: var(--dark-mid); }
+.community-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-top: 3rem; }
+.c-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(201,168,76,0.12);
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  transition: border-color 0.3s, background 0.3s, transform 0.3s;
+}
+.c-card:hover { border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.05); transform: translateY(-4px); }
+.c-card-icon { font-size: 2.5rem; margin-bottom: 1.2rem; display: block; }
+.c-card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: 1.4rem; font-weight: 400; margin-bottom: 0.75rem; }
+.c-card p { color: rgba(255,255,255,0.4); font-size: 0.9rem; line-height: 1.7; }
+
+/* ── PRAYER FORM ── */
+.prayer-section { background: var(--cream); }
+.prayer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; margin-top: 3rem; }
+.prayer-text p { color: var(--text-light); font-size: 1.05rem; line-height: 1.8; margin-bottom: 1rem; }
+.prayer-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-group label { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-light); font-weight: 500; }
+.form-group input, .form-group textarea, .form-group select {
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  width: 100%;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px rgba(107,91,142,0.1);
+}
+.form-group textarea { resize: vertical; min-height: 120px; }
+.form-submit {
+  background: var(--purple);
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  align-self: flex-start;
+}
+.form-submit:hover { background: #5a4a7a; transform: translateY(-2px); }
+.form-success { display: none; background: rgba(42,157,143,0.1); border: 1px solid var(--teal); border-radius: 4px; padding: 1rem 1.2rem; color: var(--teal); font-size: 0.95rem; }
+
+/* ── MAP ── */
+.map-section { background: #fff; padding: 0; }
+.map-wrapper {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+.map-wrapper iframe { width: 100%; height: 100%; border: none; display: block; }
+.map-overlay {
+  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  display: flex; align-items: center; gap: 1rem;
+  white-space: nowrap;
+}
+.map-overlay-icon { font-size: 1.5rem; }
+.map-overlay-text { font-size: 0.9rem; color: var(--text); font-weight: 500; }
+.map-overlay-text span { color: var(--gold); font-weight: 600; }
+
+/* ── CONTACT ── */
+.contact-section { background: var(--cream); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+.contact-item {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1.8rem;
+  border-left: 3px solid var(--gold);
+  background: #fff;
+  border-radius: 0 8px 8px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.contact-item:hover { transform: translateX(4px); box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+.contact-icon { font-size: 1.5rem; flex-shrink: 0; }
+.contact-label { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.3rem; }
+.contact-value { color: var(--text); font-size: 1rem; }
+.contact-value a { color: var(--text); text-decoration: none; }
+.contact-value a:hover { color: var(--purple); }
+
+/* ── SOCIAL ── */
+.social-row { display: flex; gap: 1rem; justify-content: center; margin-top: 3rem; flex-wrap: wrap; }
+.social-btn {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.social-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+.social-tg { background: #0088cc; color: #fff; }
+.social-ig { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
+.social-yt { background: #ff0000; color: #fff; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--dark);
+  padding: 3rem 2rem 2rem;
+  border-top: 1px solid rgba(201,168,76,0.12);
+}
+.footer-inner { max-width: 1060px; margin: 0 auto; }
+.footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; flex-wrap: wrap; gap: 2rem; }
+.footer-logo .logo-name { font-size: 1.4rem; }
+.footer-logo .logo-slogan { color: rgba(255,255,255,0.3); }
+.footer-links { display: flex; gap: 2rem; flex-wrap: wrap; }
+.footer-links a { color: rgba(255,255,255,0.35); text-decoration: none; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+.footer-links a:hover { color: var(--gold); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem; text-align: center; }
+.footer-bottom p { color: rgba(255,255,255,0.2); font-size: 0.78rem; letter-spacing: 0.06em; }
+.footer-bottom strong { color: rgba(201,168,76,0.6); font-weight: 400; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .community-cards { grid-template-columns: 1fr 1fr; }
+  .pastor-grid { grid-template-columns: 1fr; text-align: center; }
+  .pastor-photo { margin: 0 auto; }
+  .pastor-quote { text-align: left; }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: block; }
+
+  .welcome-grid,
+  .contact-grid,
+  .prayer-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+  .community-cards { grid-template-columns: 1fr; }
+
+  section { padding: 4.5rem 1.5rem; }
+
+  .hero h1 { font-size: 3rem; }
+
+  .hero-buttons { flex-direction: column; align-items: center; }
+
+  .map-overlay { width: calc(100% - 3rem); left: 1.5rem; transform: none; }
+
+  .footer-top { flex-direction: column; align-items: center; text-align: center; }
+  .footer-links { justify-content: center; }
+}
 </style>
 </head>
 <body>
-<nav>
+
+<!-- NAV -->
+<nav id="mainNav">
   <a href="#" class="nav-logo">
     <div class="logo-icon">
       <span class="e"></span><span class="f"></span><span class="e"></span>
@@ -92,58 +496,374 @@
       <span class="logo-slogan">ТВОЯ ЦЕРКОВЬ · ТВОЯ СЕМЬЯ</span>
     </div>
   </a>
+
   <ul class="nav-links">
-    <li><a href="#welcome">ЦЕРКОВЬ</a></li>
-    <li><a href="#info">ПРИСОЕДИНИТЬСЯ</a></li>
-    <li><a href="#contact">КОНТАКТЫ</a></li>
-    <li><a href="#contact" class="nav-cta">ПОЖЕРТВОВАТЬ</a></li>
+    <li><a href="#welcome">О нас</a></li>
+    <li><a href="#schedule">Расписание</a></li>
+    <li><a href="#prayer">Молитва</a></li>
+    <li><a href="#contact">Контакты</a></li>
+    <li><a href="#prayer" class="nav-cta">Пожертвовать</a></li>
   </ul>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
 </nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#welcome" onclick="closeMenu()">О нас</a>
+  <a href="#schedule" onclick="closeMenu()">Расписание</a>
+  <a href="#pastor" onclick="closeMenu()">Пастор</a>
+  <a href="#prayer" onclick="closeMenu()">Молитвенные запросы</a>
+  <a href="#contact" onclick="closeMenu()">Контакты</a>
+  <a href="#prayer" class="m-cta" onclick="closeMenu()">Пожертвовать</a>
+</div>
+
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-cross">✝</div>
-  <p class="hero-subtitle">Церковь</p>
-  <h1>Свет <span>Миру</span></h1>
-  <p class="hero-location">📍 Сутоморе, Черногория</p>
-  <div class="hero-divider"></div>
-  <p class="hero-verse">«Вы — свет мира. Не может укрыться город,<br>стоящий на верху горы.»<br><em>— Матфея 5:14</em></p>
-  <div class="scroll-hint"><span class="scroll-arrow">↓</span><span>Узнать больше</span></div>
+  <div class="hero-bg"></div>
+  <div class="hero-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+  <div class="hero-content">
+    <svg class="hero-cross-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="40" y="4" width="20" height="92" rx="5" fill="url(#cg)"/>
+      <rect x="4" y="28" width="92" height="20" rx="5" fill="url(#cg)"/>
+      <defs><linearGradient id="cg" x1="4" y1="4" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#ffd93d"/>
+        <stop offset="100%" stop-color="#f5b800"/>
+      </linearGradient></defs>
+    </svg>
+    <p class="hero-subtitle">Евангельская церковь</p>
+    <h1>Свет <span>Миру</span></h1>
+    <p class="hero-location">Сутоморе, Черногория</p>
+    <div class="hero-divider"></div>
+    <div class="hero-verse-block">
+      <p class="hero-verse-text">«Вы — свет мира.<br>Не может укрыться город,<br>стоящий на верху горы.»</p>
+      <p class="hero-verse-ref">Матфея&nbsp;5:14</p>
+    </div>
+    <div class="hero-buttons">
+      <a href="#schedule" class="btn-primary">Расписание служб</a>
+      <a href="#contact" class="btn-outline">Как нас найти</a>
+    </div>
+    <style>
+    .hero-cross-svg { width: 110px; height: 110px; margin: 0 auto 2.5rem; display: block; filter: drop-shadow(0 0 24px rgba(201,168,76,0.6)); animation: glow-svg 3s ease-in-out infinite alternate; }
+    @keyframes glow-svg { from { filter: drop-shadow(0 0 8px rgba(201,168,76,0.3)); } to { filter: drop-shadow(0 0 28px rgba(201,168,76,0.8)); } }
+    </style>
+  </div>
+  <div class="scroll-hint">
+    <span>↓</span>
+    <span>Узнать больше</span>
+  </div>
 </section>
+
+<!-- WELCOME -->
 <section class="welcome" id="welcome">
   <div class="container">
     <div class="welcome-grid">
-      <div class="welcome-text">
+      <div class="welcome-text reveal-left">
         <p class="section-label">Добро пожаловать</p>
         <h2 class="section-title">Место, где<br>открыто каждое сердце</h2>
-        <p>Мы — церковь «Свет Миру» в Сутоморе. Мы рады каждому, кто ищет Бога, нуждается в поддержке или просто хочет познакомиться с нами.</p>
-        <p>Независимо от того, где вы находитесь на своём духовном пути — здесь вам рады.</p>
+        <p>Мы — церковь «Свет Миру» в Сутоморе, Черногория. Евангельская христианская церковь, основанная на Слове Божьем.</p>
+        <p>Мы рады каждому, кто ищет Бога, нуждается в поддержке или просто хочет познакомиться с нами. Независимо от того, где вы находитесь на своём духовном пути — здесь вам рады.</p>
+        <p>Приходите такими, какие вы есть. Мы — семья.</p>
       </div>
-      <div class="welcome-ornament">✝</div>
+      <div class="reveal-right">
+        <div class="welcome-quote">
+          <div class="welcome-cross-big">✝</div>
+          <blockquote>«Ибо где двое или трое собраны во имя Моё, там Я посреди них»</blockquote>
+          <cite>— Матфея 18:20</cite>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-<section class="info-section" id="info">
+
+<!-- SCHEDULE -->
+<section class="schedule-section" id="schedule">
   <div class="container">
-    <p class="section-label" style="color:var(--gold)">Всё необходимое</p>
-    <h2 class="section-title light">Информация</h2>
-    <div class="cards-grid">
-      <div class="card"><span class="card-icon">🕊️</span><h3>Богослужения</h3><p>Расписание служб и собраний скоро будет добавлено. Следите за обновлениями.</p></div>
-      <div class="card"><span class="card-icon">📖</span><h3>Библейские группы</h3><p>Небольшие группы для изучения Писания и совместного общения. Подробности — скоро.</p></div>
-      <div class="card"><span class="card-icon">🤝</span><h3>Служение</h3><p>Мы верим в силу общины. Присоединяйтесь к нашим служениям и инициативам.</p></div>
+    <p class="section-label reveal">Приходите к нам</p>
+    <h2 class="section-title reveal">Расписание служений</h2>
+    <div class="schedule-grid">
+      <div class="schedule-card reveal">
+        <p class="schedule-day">Воскресенье</p>
+        <p class="schedule-name">Воскресное богослужение</p>
+        <p class="schedule-time">11:00</p>
+        <p class="schedule-desc">Главное воскресное служение. Прославление, проповедь Слова Божьего, молитва. Добро пожаловать всей семьёй.</p>
+      </div>
+      <div class="schedule-card reveal">
+        <p class="schedule-day">Вторник</p>
+        <p class="schedule-name">Общая молитва</p>
+        <p class="schedule-time">19:00</p>
+        <p class="schedule-desc">Совместная молитва всей церкви. Время ходатайства, благодарения и поиска Бога вместе.</p>
+      </div>
+      <div class="schedule-card reveal">
+        <p class="schedule-day">Среда</p>
+        <p class="schedule-name">Разбор Слова Божьего</p>
+        <p class="schedule-time">19:00</p>
+        <p class="schedule-desc">Изучение и чтение Библии. Живое общение, вопросы и ответы, совместная молитва.</p>
+      </div>
+      <div class="schedule-card reveal">
+        <p class="schedule-day">Четверг</p>
+        <p class="schedule-name">Домашние группы</p>
+        <p class="schedule-time">19:00</p>
+        <p class="schedule-desc">Малые группы в Баре и Сутоморе. Уютное общение, изучение Слова и молитва в небольшом кругу.</p>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- PASTOR -->
+<section class="pastor-section" id="pastor">
+  <div class="container">
+    <div class="pastor-grid">
+      <div class="pastor-photo reveal-left"><svg width="72" height="72" viewBox="0 0 72 72" fill="none"><rect x="30" y="4" width="12" height="64" rx="3" fill="url(#pc)"/><rect x="4" y="24" width="64" height="12" rx="3" fill="url(#pc)"/><defs><linearGradient id="pc" x1="4" y1="4" x2="68" y2="68" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffd93d"/><stop offset="100%" stop-color="#f5b800"/></linearGradient></defs></svg></div>
+      <div class="reveal-right">
+        <p class="pastor-label">Слово пастора</p>
+        <p class="pastor-name">Добро пожаловать</p>
+        <p class="pastor-quote">«Мы верим, что каждый человек создан с целью — быть светом в этом мире. Наша церковь — это место, где вы найдёте любовь, поддержку и истину Слова Божьего.»</p>
+        <p class="pastor-bio">Церковь «Свет Миру» в Сутоморе основана на вере, любви и единстве. Мы приглашаем вас стать частью нашей семьи — независимо от вашего прошлого, национальности или языка.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="community-section">
+  <div class="container">
+    <p class="section-label reveal" style="color:var(--gold)">Наша жизнь</p>
+    <h2 class="section-title light reveal">Чем мы живём</h2>
+    <div class="community-cards">
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 12 10 12 20c0 4.42 3.58 8 8 8s8-3.58 8-8c0-10-8-16-8-16z" fill="#c9a84c" opacity="0.8"/><path d="M20 8v24M12 20h16" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <h3>Богослужения</h3>
+        <p>Еженедельные служения с живым прославлением, проповедью и молитвой. Приходите с семьёй.</p>
+      </div>
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="8" y="6" width="24" height="30" rx="2" stroke="#c9a84c" stroke-width="1.5"/><path d="M8 10h24M13 16h14M13 20h14M13 24h10" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+        <h3>Слово Божье</h3>
+        <p>Библейские занятия и малые группы для глубокого изучения Писания и совместного роста.</p>
+      </div>
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M10 22l4-4 4 4 8-8" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 30c0 0 4-4 12-4s12 4 12 4" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="14" r="5" stroke="#c9a84c" stroke-width="1.5"/></svg></span>
+        <h3>Служение</h3>
+        <p>Мы служим нашему городу и общине. Есть много способов вложить свои таланты в доброе дело.</p>
+      </div>
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="14" cy="14" r="4" stroke="#c9a84c" stroke-width="1.5"/><circle cx="26" cy="14" r="4" stroke="#c9a84c" stroke-width="1.5"/><circle cx="20" cy="24" r="3" stroke="#c9a84c" stroke-width="1.5"/><path d="M6 32c0-4.42 3.58-8 8-8M26 24c4.42 0 8 3.58 8 8" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <h3>Семья</h3>
+        <p>Альфа-курсы, инкаунтеры, домашние встречи, коворкинги, праздники и многое другое. Церковь — это большая семья.</p>
+      </div>
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M16 28V14l16-4v14" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="28" r="3" stroke="#c9a84c" stroke-width="1.5"/><circle cx="29" cy="24" r="3" stroke="#c9a84c" stroke-width="1.5"/></svg></span>
+        <h3>Поклонение</h3>
+        <p>Живое прославление на каждом служении. Музыка, которая трогает сердце и приближает к Богу.</p>
+      </div>
+      <div class="c-card reveal">
+        <span class="c-card-icon"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="#c9a84c" stroke-width="1.5"/><path d="M8 20h24M20 8c-4 4-4 16 0 24M20 8c4 4 4 16 0 24" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+        <h3>Миссия</h3>
+        <p>Мы верим, что Евангелие для всех. Участвуем в миссионерских проектах и несём свет в мир.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRAYER FORM -->
+<section class="prayer-section" id="prayer">
+  <div class="container">
+    <div class="prayer-grid">
+      <div class="reveal-left">
+        <p class="section-label">Мы молимся за вас</p>
+        <h2 class="section-title">Молитвенный запрос</h2>
+        <div class="prayer-text">
+          <p>Мы верим в силу молитвы. Если у вас есть нужда — поделитесь с нами. Наша команда помолится за вас лично.</p>
+          <p>Всё, что вы напишете, останется конфиденциальным. Мы молимся за каждый запрос.</p>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <form class="prayer-form" id="prayerForm" onsubmit="submitForm(event)">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" placeholder="Как вас зовут?" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email (необязательно)</label>
+            <input type="email" id="email" placeholder="Для обратной связи">
+          </div>
+          <div class="form-group">
+            <label for="request">Ваш запрос</label>
+            <textarea id="request" placeholder="Напишите о вашей нужде или благодарности..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Отправить запрос</button>
+          <div class="form-success" id="formSuccess">
+            🙏 Спасибо! Мы получили ваш запрос и помолимся за вас.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-section">
+  <div class="map-wrapper">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2971.0!2d19.0603!3d42.1283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDA3JzQyLjAiTiAxOcKwMDMnMzcuMSJF!5e0!3m2!1sru!2s!4v1700000000000!5m2!1sru!2s"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <div class="map-overlay">
+      <span class="map-overlay-icon">📍</span>
+      <div class="map-overlay-text">
+        <span>Сутоморе</span>, Черногория
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="container">
-    <p class="section-label">Мы рядом</p>
-    <h2 class="section-title">Контакты</h2>
+    <p class="section-label reveal">Мы рядом</p>
+    <h2 class="section-title reveal">Контакты</h2>
     <div class="contact-grid">
-      <div class="contact-item"><span class="contact-icon">📍</span><div><p class="contact-label">Адрес</p><p class="contact-value">Сутоморе, Черногория</p></div></div>
-      <div class="contact-item"><span class="contact-icon">✉️</span><div><p class="contact-label">Email</p><p class="contact-value">info@svetmiru.me</p></div></div>
-      <div class="contact-item"><span class="contact-icon">📞</span><div><p class="contact-label">Телефон</p><p class="contact-value">— скоро —</p></div></div>
-      <div class="contact-item"><span class="contact-icon">🕐</span><div><p class="contact-label">Время работы</p><p class="contact-value">— скоро —</p></div></div>
+      <div class="contact-item reveal">
+        <span class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#c9a84c"/></svg></span>
+        <div>
+          <p class="contact-label">Адрес</p>
+          <p class="contact-value"><a href="https://maps.app.goo.gl/cMULSwqb9KysKgNz5" target="_blank" style="color:var(--text);text-decoration:none;border-bottom:1px dashed var(--gold)">Сутоморе, Черногория</a></p>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <span class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#c9a84c"/></svg></span>
+        <div>
+          <p class="contact-label">Email</p>
+          <p class="contact-value"><a href="mailto:svet.miru@internet.ru">svet.miru@internet.ru</a></p>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <span class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#c9a84c"/></svg></span>
+        <div>
+          <p class="contact-label">Телефон</p>
+          <p class="contact-value">— скоро —</p>
+        </div>
+      </div>
+      <div class="contact-item reveal">
+        <span class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z" fill="#c9a84c"/></svg></span>
+        <div>
+          <p class="contact-label">Расписание</p>
+          <p class="contact-value">Вс 11:00 · Вт 19:00 · Ср 19:00 · Чт 19:00</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="social-row reveal">
+      <a href="https://www.instagram.com/svetmirumne/" target="_blank" class="social-btn social-ig">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        Instagram
+      </a>
+      <a href="https://www.youtube.com/@svetmirumontenegro" target="_blank" class="social-btn social-yt">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+        YouTube
+      </a>
     </div>
   </div>
 </section>
-<footer><p><strong>Церковь «Свет Миру»</strong> · Сутоморе, Черногория · 2026</p></footer>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo nav-logo">
+        <div class="logo-icon">
+          <span class="e"></span><span class="f"></span><span class="e"></span>
+          <span class="f"></span><span class="f"></span><span class="f"></span>
+          <span class="e"></span><span class="f"></span><span class="e"></span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name" style="color:#fff">СВЕТ МИРУ</span>
+          <span class="logo-slogan">ТВОЯ ЦЕРКОВЬ · ТВОЯ СЕМЬЯ</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#welcome">О нас</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#pastor">Пастор</a>
+        <a href="#prayer">Молитва</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><strong>Церковь «Свет Миру»</strong> · Сутоморе, Черногория · 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Sticky nav shadow
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  nav.classList.toggle('scrolled', window.scrollY > 10);
+});
+
+// Hamburger menu
+const toggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+
+function closeMenu() {
+  toggle.classList.remove('open');
+  mobileMenu.classList.remove('open');
+}
+
+// Close on outside click
+document.addEventListener('click', (e) => {
+  if (!toggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+    closeMenu();
+  }
+});
+
+// Scroll animations
+const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+revealElements.forEach(el => observer.observe(el));
+
+// Staggered card animations
+document.querySelectorAll('.schedule-card, .c-card').forEach((card, i) => {
+  card.style.transitionDelay = `${i * 0.1}s`;
+});
+
+// Prayer form
+function submitForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.form-submit');
+  btn.textContent = 'Отправляем...';
+  btn.disabled = true;
+
+  setTimeout(() => {
+    document.getElementById('prayerForm').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }, 1000);
+}
+</script>
 </body>
 </html>
