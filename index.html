@@ -2,6 +2,13 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<!-- Google tag (analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NNKG7GPK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Свет Миру — Церковь в Сутоморе, Черногория</title>
 <meta name="description" content="Церковь «Свет Миру» в Сутоморе, Черногория. Евангельская церковь. Богослужения, библейские группы, живая община.">
@@ -864,6 +871,40 @@ function submitForm(e) {
     document.getElementById('formSuccess').style.display = 'block';
   }, 1000);
 }
+</script>
+<script>
+// Аналитика: события кликов по кнопкам и ссылкам
+(function () {
+  function send(name, params) {
+    try { gtag('event', name, params || {}); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a, button');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+    if (href.indexOf('mailto:') === 0) {
+      send('click_email', { link_text: text });
+    } else if (href.indexOf('tel:') === 0) {
+      send('click_phone', { link_text: text });
+    } else if (href.indexOf('maps.app.goo.gl') !== -1 || href.indexOf('google.com/maps') !== -1) {
+      send('click_map', { link_text: text });
+    } else if (href.indexOf('instagram.com') !== -1) {
+      send('click_instagram');
+    } else if (href.indexOf('youtube.com') !== -1) {
+      send('click_youtube');
+    } else if (a.classList.contains('nav-cta') || a.classList.contains('m-cta')) {
+      send('click_donate', { link_text: text });
+    } else if (a.classList.contains('btn-primary') || a.classList.contains('btn-outline')) {
+      send('click_hero_button', { link_text: text });
+    } else if (href.charAt(0) === '#' && href.length > 1) {
+      send('click_menu', { section: href.slice(1) });
+    }
+  });
+  document.addEventListener('submit', function (e) {
+    if (e.target && e.target.id === 'prayerForm') send('prayer_form_submit');
+  });
+})();
 </script>
 </body>
 </html>
