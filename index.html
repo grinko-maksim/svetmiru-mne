@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Свет Миру — Церковь в Сутоморе</title>
+<meta name="description" content="Церковь «Свет Миру» в Сутоморе, Черногория. Добро пожаловать!">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --gold: #c9a84c; --gold-light: #e8d5a3; --dark: #1a1612;
+    --dark-mid: #2d2520; --cream: #f9f5ee; --text: #3d3530; --text-light: #7a6e65;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--text); line-height: 1.7; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: #fff; display: flex; align-items: center; justify-content: space-between;
+    padding: 0 2rem; height: 72px; border-top: 4px solid #6b5b8e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+  .logo-icon { display: grid; grid-template-columns: repeat(3, 14px); grid-template-rows: repeat(3, 14px); gap: 3px; }
+  .logo-icon span { width: 14px; height: 14px; border-radius: 50%; }
+  .logo-icon span.f { background: linear-gradient(135deg, #ffd93d, #f5b800); }
+  .logo-icon span.e { background: transparent; border: 2.5px solid #ffd020; }
+  .logo-text { display: flex; flex-direction: column; gap: 1px; }
+  .logo-name { color: #1a1a1a; font-size: 1.9rem; font-weight: 900; letter-spacing: 0.04em; line-height: 1; font-family: 'Inter', sans-serif; }
+  .logo-slogan { color: #888; font-size: 0.6rem; letter-spacing: 0.18em; line-height: 1; font-weight: 400; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { color: #333; text-decoration: none; font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: #d4a017; }
+  .nav-cta { background: #2a9d8f; color: #fff !important; padding: 0.5rem 1.1rem; border-radius: 3px; font-weight: 700 !important; }
+  .nav-cta:hover { background: #238a7d; }
+  .hero { min-height: 100vh; background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6rem 2rem 4rem; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 60%, rgba(201,168,76,0.08) 0%, transparent 70%); }
+  .hero-cross { font-size: 3.5rem; color: var(--gold); margin-bottom: 2rem; opacity: 0.9; animation: glow 3s ease-in-out infinite alternate; }
+  @keyframes glow { from { text-shadow: 0 0 10px rgba(201,168,76,0.3); } to { text-shadow: 0 0 30px rgba(201,168,76,0.6); } }
+  .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 300; color: #fff; letter-spacing: 0.04em; line-height: 1.1; margin-bottom: 0.5rem; }
+  .hero h1 span { color: var(--gold); }
+  .hero-subtitle { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: clamp(1rem, 2.5vw, 1.4rem); font-weight: 300; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 1.5rem; }
+  .hero-location { color: rgba(255,255,255,0.45); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 3rem; }
+  .hero-divider { width: 60px; height: 1px; background: var(--gold); margin: 0 auto 2rem; opacity: 0.6; }
+  .hero-verse { max-width: 480px; color: rgba(255,255,255,0.55); font-size: 0.95rem; font-style: italic; line-height: 1.8; }
+  .scroll-hint { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.3); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; animation: bounce 2s ease-in-out infinite; }
+  @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
+  .scroll-arrow { font-size: 1.2rem; }
+  section { padding: 6rem 2rem; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  .section-label { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; font-weight: 500; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; color: var(--dark); line-height: 1.2; margin-bottom: 1.5rem; }
+  .section-title.light { color: #fff; }
+  .welcome { background: var(--cream); }
+  .welcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .welcome-text p { color: var(--text-light); margin-bottom: 1.2rem; font-size: 1.05rem; }
+  .welcome-ornament { display: flex; align-items: center; justify-content: center; font-size: 6rem; color: var(--gold); opacity: 0.15; font-family: 'Cormorant Garamond', serif; }
+  .info-section { background: var(--dark-mid); }
+  .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15); border-radius: 4px; padding: 2rem; text-align: center; transition: border-color 0.3s, background 0.3s; }
+  .card:hover { border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.05); }
+  .card-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
+  .card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold-light); font-size: 1.3rem; font-weight: 400; margin-bottom: 0.75rem; }
+  .card p { color: rgba(255,255,255,0.45); font-size: 0.9rem; line-height: 1.7; }
+  .contact-section { background: var(--cream); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3rem; }
+  .contact-item { display: flex; gap: 1rem; align-items: flex-start; padding: 1.5rem; border-left: 2px solid var(--gold); background: #fff; border-radius: 0 4px 4px 0; }
+  .contact-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
+  .contact-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.3rem; }
+  .contact-value { color: var(--text); font-size: 1rem; }
+  footer { background: var(--dark); text-align: center; padding: 2.5rem 2rem; border-top: 1px solid rgba(201,168,76,0.15); }
+  footer p { color: rgba(255,255,255,0.3); font-size: 0.8rem; letter-spacing: 0.08em; }
+  footer strong { color: var(--gold); font-weight: 400; }
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .welcome-grid, .cards-grid, .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .welcome-ornament { display: none; }
+    section { padding: 4rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">
+      <span class="e"></span><span class="f"></span><span class="e"></span>
+      <span class="f"></span><span class="f"></span><span class="f"></span>
+      <span class="e"></span><span class="f"></span><span class="e"></span>
+    </div>
+    <div class="logo-text">
+      <span class="logo-name">СВЕТ МИРУ</span>
+      <span class="logo-slogan">ТВОЯ ЦЕРКОВЬ · ТВОЯ СЕМЬЯ</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#welcome">ЦЕРКОВЬ</a></li>
+    <li><a href="#info">ПРИСОЕДИНИТЬСЯ</a></li>
+    <li><a href="#contact">КОНТАКТЫ</a></li>
+    <li><a href="#contact" class="nav-cta">ПОЖЕРТВОВАТЬ</a></li>
+  </ul>
+</nav>
+<section class="hero">
+  <div class="hero-cross">✝</div>
+  <p class="hero-subtitle">Церковь</p>
+  <h1>Свет <span>Миру</span></h1>
+  <p class="hero-location">📍 Сутоморе, Черногория</p>
+  <div class="hero-divider"></div>
+  <p class="hero-verse">«Вы — свет мира. Не может укрыться город,<br>стоящий на верху горы.»<br><em>— Матфея 5:14</em></p>
+  <div class="scroll-hint"><span class="scroll-arrow">↓</span><span>Узнать больше</span></div>
+</section>
+<section class="welcome" id="welcome">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="welcome-text">
+        <p class="section-label">Добро пожаловать</p>
+        <h2 class="section-title">Место, где<br>открыто каждое сердце</h2>
+        <p>Мы — церковь «Свет Миру» в Сутоморе. Мы рады каждому, кто ищет Бога, нуждается в поддержке или просто хочет познакомиться с нами.</p>
+        <p>Независимо от того, где вы находитесь на своём духовном пути — здесь вам рады.</p>
+      </div>
+      <div class="welcome-ornament">✝</div>
+    </div>
+  </div>
+</section>
+<section class="info-section" id="info">
+  <div class="container">
+    <p class="section-label" style="color:var(--gold)">Всё необходимое</p>
+    <h2 class="section-title light">Информация</h2>
+    <div class="cards-grid">
+      <div class="card"><span class="card-icon">🕊️</span><h3>Богослужения</h3><p>Расписание служб и собраний скоро будет добавлено. Следите за обновлениями.</p></div>
+      <div class="card"><span class="card-icon">📖</span><h3>Библейские группы</h3><p>Небольшие группы для изучения Писания и совместного общения. Подробности — скоро.</p></div>
+      <div class="card"><span class="card-icon">🤝</span><h3>Служение</h3><p>Мы верим в силу общины. Присоединяйтесь к нашим служениям и инициативам.</p></div>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="contact">
+  <div class="container">
+    <p class="section-label">Мы рядом</p>
+    <h2 class="section-title">Контакты</h2>
+    <div class="contact-grid">
+      <div class="contact-item"><span class="contact-icon">📍</span><div><p class="contact-label">Адрес</p><p class="contact-value">Сутоморе, Черногория</p></div></div>
+      <div class="contact-item"><span class="contact-icon">✉️</span><div><p class="contact-label">Email</p><p class="contact-value">info@svetmiru.me</p></div></div>
+      <div class="contact-item"><span class="contact-icon">📞</span><div><p class="contact-label">Телефон</p><p class="contact-value">— скоро —</p></div></div>
+      <div class="contact-item"><span class="contact-icon">🕐</span><div><p class="contact-label">Время работы</p><p class="contact-value">— скоро —</p></div></div>
+    </div>
+  </div>
+</section>
+<footer><p><strong>Церковь «Свет Миру»</strong> · Сутоморе, Черногория · 2026</p></footer>
+</body>
+</html>
