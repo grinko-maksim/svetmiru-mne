@@ -98,7 +98,8 @@ nav a:hover{background:#262a24}nav a:last-child{background:var(--lime);color:var
 
 /* пастор */
 .pastor{background:var(--paper);color:var(--ink);padding-block:clamp(90px,14vw,210px);position:relative}
-.pastor blockquote{font-size:clamp(28px,4.3vw,74px);font-weight:600;line-height:1.1;letter-spacing:-.04em;max-width:20em}
+.pastor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:40px clamp(30px,6vw,110px);align-items:center}.pastor img{aspect-ratio:3/4;object-position:50% 49%;border-radius:24px}
+.pastor blockquote{font-size:clamp(28px,3.5vw,60px);font-weight:600;line-height:1.1;letter-spacing:-.04em}
 .pastor p{margin-top:32px;font-size:20px}
 .all{margin:clamp(50px,7vw,110px) auto 0;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px clamp(24px,4vw,70px);align-items:end}
 .all img{border-radius:24px}.all .big{font-size:clamp(26px,2.7vw,44px);font-weight:600;line-height:1.08;letter-spacing:-.03em;margin-bottom:16px}
@@ -144,7 +145,7 @@ footer .btn{background:var(--ink);color:#fff}footer .btn:hover{background:var(--
 
 @media(max-width:860px){
  nav{display:none}#mt{display:block}
- .all,.contact,.pray .t{grid-template-columns:minmax(0,1fr)}.info h2{font-size:24.5vw}
+ .all,.contact,.pastor,.pray .t{grid-template-columns:minmax(0,1fr)}.info h2{font-size:24.5vw}
  .hero h1{font-size:51vw;white-space:normal;line-height:.74;bottom:252px;text-align:left;padding-left:14px}
  .hero h1 br{display:block}
  .hero .low{flex-direction:column;align-items:start;gap:16px}
@@ -209,8 +210,9 @@ footer .btn{background:var(--ink);color:#fff}footer .btn:hover{background:var(--
 
 <!-- Когда будет портрет, добавить сюда фото пастора -->
 <section class="pastor g" id="pastor">
-  <blockquote>«Мы верим, что каждый человек создан с целью — быть светом в этом мире. Наша церковь — это место, где вы найдёте любовь, поддержку и истину Слова Божьего.»</blockquote>
-  <p>Слово пастора</p>
+  <img src="photo_2026-09-30_10-13-49.jpg" width="853" height="1280" loading="lazy" alt="Пастор Анатолий">
+  <div><blockquote>«Мы верим, что каждый человек создан с целью — быть светом в этом мире. Наша церковь — это место, где вы найдёте любовь, поддержку и истину Слова Божьего.»</blockquote>
+  <p>Пастор Анатолий</p></div>
 </section>
 
 <section class="meet g" id="meet">
